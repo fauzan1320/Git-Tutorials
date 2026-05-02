@@ -1,0 +1,2 @@
+Changed to be staged
+Chnged again while being inside stage
