@@ -1,2 +1,4 @@
 random_file.log
 error.log
+*.log
+dir/
